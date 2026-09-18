@@ -859,6 +859,8 @@ For Jetpack Compose related Docs: [Awesome Jetpack Compose Learning Resources](h
 
 - [The Mobile Security Testing Guide (MSTG)](https://github.com/OWASP/owasp-mstg) - Is a comprehensive manual for mobile app security development, testing and reverse engineering.
 
+- [Device Changer](https://deviceschanger.org) - LSPosed module for Android device profile simulation, used for QA compatibility testing and fraud/integrity flow testing without physical devices.
+
 - [Android Table of Elements](https://www.androidelements.com/) - A Learning Roadmap for Android Developers.
 
 - [AndroidX Tech](https://androidx.tech/) - Here you will find details about all of the artifacts and packages that make up the AndroidX family.
