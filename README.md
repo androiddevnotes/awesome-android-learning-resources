@@ -193,6 +193,8 @@ Content in languages other than English is tagged according to ISO 639-2 codes.
 
 - [Debug your Apps without cable](https://medium.com/native-mobile-bits/debug-your-apps-without-cable-99452daf8755) - As an Android developer, Debugging is one of the most common tasks which we do on a daily basis, lets do it easily.
 
+- [Debugging state transitions in Actron Weather](https://github.com/roman-n1/actron/tree/main/examples/weather#session-history-and-replay) - Run a Compose Multiplatform weather app on Android, record a city search and replay the state changes without repeating network requests.
+
 ## Scholarships : 
 
 - [Google Africa Developer Scholarship](https://andela.com/alc/in-progress/google-africa-developer-scholarship-2021/) (limited to Africa) is a program that gives participants free access to select courses, projects, embedded labs (powered by Qwiklabs) and skill assessments on Pluralsight; plus support from the Google Developer community. The program is in partnership with tech talent companies Pluralsight, Andela and Google. Google will give full scholarships (with certifications in Android and cloud development) to the top 1,000 students (beginner and intermediate developers) at the end of the training.
