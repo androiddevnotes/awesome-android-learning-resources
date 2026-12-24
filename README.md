@@ -913,6 +913,7 @@ Creating Working Applications.
 ## Open-source projects
 
 - [Awesome Android Kotlin Apps](https://github.com/androiddevnotes/awesome-android-kotlin-apps) - A curated list of awesome android kotlin apps by open-source contributors.
+- [Annapurna](https://github.com/ShashankS1011/Annapurna) - Privacy-first, offline-first Android recipe vault, weekly meal planner, and grocery assistant with Material 3 spice themes.
 
 - [GitHub Advanced Search](https://docs.github.com/en/github/searching-for-information-on-github/about-searching-on-github) - Use the advanced search on GitHub and find open-source projects to your liking.
 
